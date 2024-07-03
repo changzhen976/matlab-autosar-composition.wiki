@@ -1,9 +1,12 @@
-Welcome to the Wiki.
+# New an AutoSar Model
 
-# topic
+1. new a project based on git
+2. new compositon
+3. new component model
 
-## topic
+# Modify model
+1. add port
 
-## topic
 
-### top
+# export code&Arxml
+
