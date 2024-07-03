@@ -21,7 +21,7 @@
 1. preparation
 
 #### others
-- What is AutoSar
-- How to use git
+- [What is AutoSar](https://www.autosar.org/)
+- [How to use git](https://docs.github.com/en/get-started/using-git)
 - [[About this local git server|Run-A-Git-Server]]
-- C C++ basics
+- [C C++ basics](https://www.w3cschool.cn/cpp/)
